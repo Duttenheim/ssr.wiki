@@ -1,5 +1,7 @@
 The Device class. This class binds your device inputs, like orientation, movement and location service to be used by the application. All functions below work on an instance of the Device class.
 
+# File: device.js
+
 The constructor takes two arguments, both of which are the names of the HTML divs that should be shown when the device is in portrait and landscape mode, respectively. 
 
 * BindToCamera - Binds the devices orientation and movement to a camera transform defined in the XML3D scene.
