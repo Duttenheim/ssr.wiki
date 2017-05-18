@@ -6,3 +6,15 @@ This file only has one relevant function, called **CameraStartup**, and takes th
 * The name of a ``<select>`` div used as a drop-down list for the camera devices.
 * The name of the div used to be used for displaying the camera feed.
 * An error function to call if something goes wrong when fetching camera devices. 
+
+Example JavaScript:
+
+```
+CameraStartup("video-select", "video", function(err) { alert(err); });
+```
+
+Example HTML:
+```
+<select id="video-select"></select>
+<video autoplay id="video"></video>
+```
