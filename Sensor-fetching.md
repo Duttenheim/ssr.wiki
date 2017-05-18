@@ -12,7 +12,7 @@ FetchX - Fetches sensors based on different criteria.
 
 Example JavaScript:
 
-```
+```js
 // fetch single sensor
 FetchSensor("Sokigo_spatial", [], function(json) { alert(json.contextResponses[0].contextElement.attributes) };
 
