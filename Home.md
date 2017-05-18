@@ -8,3 +8,4 @@ The toolkit is split into several parts, none of which are dependent on each oth
 * [[Sensor fetching]] - Implements a set of functions to fetch sensor data from the FIWARE server.
 * [[Camera]] - Grabs your device camera(s) and allows for switching between them.
 * [[SensorViz]] - Implements a set of visualizations to be used either as an example to build upon, or to use directly. 
+* [[Utilities]] - Contains some helper functions which are not necessarily related to any major function, but just useful to have.
