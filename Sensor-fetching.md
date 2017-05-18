@@ -10,3 +10,15 @@ FetchX - Fetches sensors based on different criteria.
 * _FetchSensorsBox_ - Fetches sensors in an area as denoted by a bounding box, with a min-point (lower left corner) and a max-point (upper right corner). 
 * _FetchSensorsRadius_ - Fetches sensors from a point with a given radius.
 
+Example JavaScript:
+
+```
+// fetch single sensor
+FetchSensor("Sokigo_spatial", [], function(json) { alert(json.contextResponses[0].contextElement.attributes) };
+
+// fetch a bunch of sensors
+FetchSensors(["Sokigo_spatial", "EnviormentalSensor_S0"], [], function(json) { alert(json.contextResponses[0].contextElement.attributes) };
+
+// fetch single sensor but only NH3 readings
+FetchSensor("Sokigo_spatial", ["NH3"], function(json) { alert(json.contextResponses[0].contextElement.attributes) };
+```
