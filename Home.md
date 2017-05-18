@@ -2,14 +2,9 @@ Welcome to the SenseSmart Region wiki!
 
 To get started with the SenseSmart Region toolkit, there are just a few functions you need to be aware of. This documentation will assume you have some understanding about XML3D, but the examples at the end will illustrate how to bind the 3D scene to your code. 
 
-FetchX - Fetches sensors based on different criteria.
-* FetchAllSensors - Just retrieves all sensors, beware, this can be a quite costly operation if the amount of sensors is really big.
-* FetchSensor - Fetches a single sensor 
-* FetchSensors - Same as above, but fetches a set of sensors
+The toolkit is split into several parts, none of which are dependent on each other but can be used as modules as required. These modules are:
 
-SensorViz - Visualize a sensor using a basic 3D object. 
-
-The Device class. This class binds your device inputs, like orientation, movement and location service to be used by the application. All functions below work on an instance of the Device class.
-* BindToCamera - Binds the devices orientation and movement to a camera transform defined in the XML3D scene.
-* TrackLocation - Continuously calls a function whenever your location service determines you have moved.  
-
+[[Device]] - Grabs your device inputs (gyro and location service) and is able to then bind it to a 3D scene.
+[[Sensor fetching]] - Implements a set of functions to fetch sensor data from the FIWARE server.
+[[Camera]] - Grabs your device camera(s) and allows for switching between them.
+[[SensorViz]] - Implements a set of visualizations to be used either as an example to build upon, or to use directly. 
