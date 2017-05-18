@@ -15,13 +15,13 @@ var cart = ConvertToWorldCoordinate({lon: 45, lat: 45, alt: 10});
 // String formatting!
 "{0} is bigger than {1}".format(5, 3); // output: "5 is bigger than 3".
 
-// Convert device orientation to quaternion (note, does not compensate for the fact that device orientation assumes the device is lying flat on a surface, such that the Z axis points up, and not forward...
+// Convert device orientation to quaternion
 var arr = ConvertOrientationToQuaternion(dev.alpha, dev.beta, dev.gamma);
 var quat = new XML3D.Quat(arr[0], arr[1], arr[2], arr[3]);
 
 // rotate 90 degrees around X such that the quat properly maps to 3D space for XML3D
 var rotX = new XML3D.Quat().rotateX(Math.PI/2);
-quat = rot.mul(quat);
+quat = rot.mul(quat); // remember, quaternions, like matrices, are not commutative!
 quat = quat.normalize();
 
 ```
