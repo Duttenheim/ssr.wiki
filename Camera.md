@@ -9,12 +9,12 @@ This file only has one relevant function, called **CameraStartup**, and takes th
 
 Example JavaScript:
 
-```
+```js
 CameraStartup("video-select", "video", function(err) { alert(err); });
 ```
 
 Example HTML:
-```
+```html
 <select id="video-select"></select>
 <video autoplay id="video"></video>
 ```
