@@ -8,23 +8,23 @@ The constructor takes two arguments, both of which are the names of the HTML div
 * TrackLocation - Continuously calls a function whenever your location service determines you have moved.  
 
 Example JavaScript:
+```js
+var Map = new google.maps.Map( ... );
+var Me = new google.maps.Marker( ... );
 
-    var Map = new google.maps.Map( ... );
-    var Me = new google.maps.Marker( ... );
+var dev = new Device("camera-mode", "map-mode");
+dev.BindToCamera("cameraTransform");
 
-    var dev = new Device("camera-mode", "map-mode");
-    dev.BindToCamera("cameraTransform");
-
-    dev.TrackLocation(function(position)
-    {
-        var latlong = new google.maps.LatLng(position.coords.latitude, position.coords.longitude);
-        Me.setPosition(latlong);
-        Map.setCenter(latlong);
-    });
-
+dev.TrackLocation(function(position)
+{
+    var latlong = new google.maps.LatLng(position.coords.latitude, position.coords.longitude);
+    Me.setPosition(latlong);
+    Map.setCenter(latlong);
+});
+```
 
 Example HTML:
-```
+```html
 <div id="camera-mode">
     <!-- Some AR thing, such as an XML3D scene, goes here! -->
     <xml3d>
