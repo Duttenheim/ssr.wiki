@@ -4,7 +4,7 @@ To get started with the SenseSmart Region toolkit, there are just a few function
 
 The toolkit is split into several parts, none of which are dependent on each other but can be used as modules as required. These modules are:
 
-[[Device]] - Grabs your device inputs (gyro and location service) and is able to then bind it to a 3D scene.
-[[Sensor fetching]] - Implements a set of functions to fetch sensor data from the FIWARE server.
-[[Camera]] - Grabs your device camera(s) and allows for switching between them.
-[[SensorViz]] - Implements a set of visualizations to be used either as an example to build upon, or to use directly. 
+* [[Device]] - Grabs your device inputs (gyro and location service) and is able to then bind it to a 3D scene.
+* [[Sensor fetching]] - Implements a set of functions to fetch sensor data from the FIWARE server.
+* [[Camera]] - Grabs your device camera(s) and allows for switching between them.
+* [[SensorViz]] - Implements a set of visualizations to be used either as an example to build upon, or to use directly. 
