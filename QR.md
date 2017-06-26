@@ -6,7 +6,7 @@ The QR scanner takes pixels (in RGBA) and searches for a 2D barcode (QR code). S
 
 An example string can look like this:
 
-```p;long:130,240;lat:240,130```
+```p;long:130;lat:240```
 
 # File: qr.js
 
@@ -30,5 +30,5 @@ This will start reading for QR codes every 1000 ms (1 seconds). Now, to get a sp
 Example JavaScript:
 
 ```js
-qr.AddListener("p", function(pos) { /* pos will be split by ';' ["long:130,240", "lat:240,130"] */});
+qr.AddListener("p", function(pos) { /* pos will be split by ';' ["long:130", "lat:240"] */});
 ```
