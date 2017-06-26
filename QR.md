@@ -22,7 +22,7 @@ Simple, now to update the QR with some fresh pixels, we use the ReadPixelsStartu
 Example JavaScript:
 
 ```js
-ReadPixelsStartup(function(data) { qr.Update(data); }, 1000);
+InitiateCapture(function(data) { qr.Update(data); }, 1000);
 ```
 
 This will start reading for QR codes every 1000 ms (1 seconds). Now, to get a specific callback for, for example positions as in the example QR code listed above, we have to add a listener with the AddListener method.
