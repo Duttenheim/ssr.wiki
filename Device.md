@@ -6,6 +6,8 @@ The constructor takes two arguments, both of which are the names of the HTML div
 
 * BindToCamera - Binds the devices orientation and movement to a camera transform defined in the XML3D scene.
 * TrackLocation - Continuously calls a function whenever your location service determines you have moved.  
+* StopLocation - Stops looking for your position.
+* ForceLocation - Provide the device with a latitude and longitude coordinate system, which triggers the TrackLocation callback.
 
 Example JavaScript:
 ```js
