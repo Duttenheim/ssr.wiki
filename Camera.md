@@ -15,6 +15,8 @@ CameraStartup("video-select", "video", function(err) { alert(err); });
 
 In addition, there is another function called ReadPixelsStartup, which takes a callback function as argument. The callback will be called each time the camera has presented a new frame, and will provide that function with the raw pixel data. In theory, this can be applied to any video element.
 
+Example JavaScript:
+
 ```js
 ReadPixelsStartup(function(data) { /* Start image for QR codes... */} );
 ```
