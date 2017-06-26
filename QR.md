@@ -32,3 +32,5 @@ Example JavaScript:
 ```js
 qr.AddListener("p", function(pos) { /* pos will be split by ';' ["long:130", "lat:240"] */});
 ```
+
+The only thing the QR code requires is to begin with the letter "p", and the appropriate function will execute. 
