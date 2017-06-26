@@ -13,12 +13,21 @@ Example JavaScript:
 CameraStartup("video-select", "video", function(err) { alert(err); });
 ```
 
-In addition, there is another function called ReadPixelsStartup, which takes a callback function as argument. The callback will be called each time the camera has presented a new frame, and will provide that function with the raw pixel data. In theory, this can be applied to any video element.
+In addition, there is another function called InitiateCapture, which takes a callback function as argument. The callback will be called each time the camera has presented a new frame, and will provide that function with the raw pixel data. In theory, this can be applied to any video element.
 
 Example JavaScript:
 
 ```js
-ReadPixelsStartup(function(data) { /* Start image for QR codes... */} );
+InitiateCapture(function(data) { /* Start image for QR codes... */} );
+```
+
+However, this only sets up the context for the camera. You can start and stop the capture at your own leisure, using.
+
+Example JavaScript:
+
+```js
+StartCapture(); // starts capture
+StopCapture();  // stop capture
 ```
 
 Example HTML:
