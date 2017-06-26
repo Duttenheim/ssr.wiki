@@ -17,7 +17,7 @@ Example JavaScript:
 var qr = new QR("video");
 ```
 
-Simple, now to update the QR with some data, we use the ReadPixelsStartup callback in the camera.js class.
+Simple, now to update the QR with some fresh pixels, we use the ReadPixelsStartup callback in the camera.js class.
 
 Example JavaScript:
 
