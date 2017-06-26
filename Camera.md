@@ -2,6 +2,13 @@ This class implements a simple way to fetch and select cameras on your device. I
 
 # File: camera.js
 
+The camera is not a class, but perhaps it should be. The camera can setup video capture to a  \<video\> element in the page. Also, the pixel values can be captured, which requires an initiation. After that, it can be started and stopped without any issues:
+
+* CameraStartup - Starts the camera capture.
+* InitiateCapture - Begins reading pixel values from the camera. Instagram filters anyone?
+* StartCapture - Actually begins the capturing initiated by InitiateCapture.
+* StopCapture - Stops capturing the video.
+
 This file only has one function to start the camera, called **CameraStartup**, and takes three arguments.
 * The name of a ``<select>`` div used as a drop-down list for the camera devices.
 * The name of the div used to be used for displaying the camera feed.
