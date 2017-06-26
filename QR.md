@@ -1,4 +1,4 @@
-The QR scanner takes pixels (in RGBA) and searches for a 2D barcode (QR code). Since images are updated more than once, the QR scanner has an update function which must be called each time a frame is to be processed. In addition, the QR class provides a neat callback function, where an identifying string can be associated with a certain loader. This string takes on the following format <key>;<arg>:<value>;<arg>:<value>;... Example string: 
+The QR scanner takes pixels (in RGBA) and searches for a 2D barcode (QR code). Since images are updated more than once, the QR scanner has an update function which must be called each time a frame is to be processed. In addition, the QR class provides a neat callback function, where an identifying string can be associated with a certain loader. This string takes on the following format \<key\>;\<arg\>:\<value\>;\<arg\>:\<value\>;... Example string: 
 
 ```p;long:130,240;lat:240,130```
 
