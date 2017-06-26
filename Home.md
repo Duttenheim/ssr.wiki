@@ -11,5 +11,6 @@ The toolkit is split into several parts, none of which are dependent on each oth
 * [[QR]] - Implements a QR barcode reader using a camera.
 * [[Fullscreen]] - Wraps fullscreen behavior for different browsers. 
 * [[Utilities]] - Contains some helper functions which are not necessarily related to any major function, but just useful to have.
+* [[Index page and main.js]] - An example implementation using all of the above.
 
 The index.html file, which is in the project root, can be used as an example to get started with. Primarily, it sets up a simple [XML3D](https://github.com/xml3d/xml3d.js) scene, and loads the js/main.js script file. The main.js is the JavaScript entry point for the example. 
