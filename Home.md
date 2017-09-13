@@ -2,6 +2,8 @@ Welcome to the SenseSmart Region wiki!
 
 To get started with the SenseSmart Region toolkit, there are just a few functions you need to be aware of. This documentation will assume you have some understanding about XML3D, but the examples at the end will illustrate how to bind the 3D scene to your code. 
 
+For a complete tutorial, go here [[Тutorial]].
+
 The toolkit is split into several parts, none of which are dependent on each other but can be used as modules as required. These modules are:
 
 * [[Device]] - Grabs your device inputs (gyro and location service) and is able to then bind it to a 3D scene.
