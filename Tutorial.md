@@ -254,5 +254,8 @@ This will attach the QR parser to the \<video\> tag we created earlier (also cal
 
 Because QR parsing can get quite computationally expensive, we amortize the cost by only running the QR scanner once every second. The <b>InitiateCapture</b> (from [[Camera]]) function tells the camera to start capturing the image frame-by-frame. Each time it gets a new image, it sends the pixels to the QR reader with the interval of 1000 milliseconds (1 second). 
 
+## Adding new visualizations
+As previously mentioned, the [[SensorViz]] is very simple, and it hard codes many things. Providing your own sensor visualization technique is very useful, so look at [[SensorViz]] for inspiration on how to make your own visualizations.
+
 ## End
 I hope this tutorial was helpful for you! Be sure to visit [[Home]] for documentation regarding each unique module. Have fun!
