@@ -12,21 +12,11 @@ To do this, there are several guides depending on your operating system:
 We recommend using either macOS or Linux, since they come with a web server pre-packaged. You should now be able to visit your own web page by typing 127.0.0.1 in your web browser. The text should be "It works!".
 
 # HTTPS
-The next step is enabling HTTPS for apache. This is required because in order to get access to the web camera, the browser has to establish a secure connection with the web server. To accomplish this, we can add this to the apache config file:
+The next step is enabling HTTPS for apache. This is required because in order to get access to the web camera, the browser has to establish a secure connection with the web server. 
 
-```http
-LoadModule ssl_module modules/mod_ssl.so
+[Enable SSL on Apache](http://files.zend.com/help/Zend-Server/content/enabling_ssl_apache.htm)
 
-Listen 443
-<VirtualHost *:443>
-    ServerName www.example.com
-    SSLEngine on
-    SSLCertificateFile "/path/to/www.example.com.cert"
-    SSLCertificateKeyFile "/path/to/www.example.com.key"
-</VirtualHost>
-```
-
-This will make it so that when we access <b>https://www.example.com</b> it will create a secure connection. The SSL certificate file and keyfile need to be generated too.
+You might also want to generate your own SSL certificates and private keys for added security.
 
 [SSL certificate and key generation tutorial](https://www.digitalocean.com/community/tutorials/openssl-essentials-working-with-ssl-certificates-private-keys-and-csrs)
 
@@ -90,6 +80,23 @@ The first thing we might want to add to the camera-mode div is some video to dis
         <video autoplay style="width: 100%; height:100%; position:absolute" id="video"></video>
     </div>
 ```
+
+Now we might have several different cameras on our device, so let's also create a camera selection box such that we can chose which camera to use.
+
+```html
+    <div id="camera-mode" style="width:100vw; height:100vh;">
+        <div>
+            Cameras:
+            <select id="video-select">
+            </select>
+        </div>
+        <video autoplay style="width: 100%; height:100%; position:absolute" id="video"></video>
+    </div>
+```
+
+Don't worry about how the video and select elements communicate right now, it is all handled by the same function later!
+
+It's important for the libraries to have access to the camera selection element, however if you want to hide it and manage the camera selection through a button, you can set the CSS display attribute to ```html style="display:hidden"```. 
 
 No AR app is complete with out the A-part! So we must also add to this div a 3D scene, which xml3d provides for us.
 
