@@ -81,6 +81,14 @@ The first thing we might want to add to the camera-mode div is some video to dis
     </div>
 ```
 
+When we eventually click on a sensor, it can be a good idea to present the data it uses somehow. A very rudimentary implementation would just put all the data in an element. The <i>SensorViz</i> and <i>SensorVizBillboard</i> example visualizers assume there is an element called 'sensor' somewhere in the document, so let's add that!
+
+```html
+    <p id="sensor" class="sensor-message">
+        [[No sensor selected]]
+    </p>
+```
+
 Now we might have several different cameras on our device, so let's also create a camera selection box such that we can chose which camera to use.
 
 ```html
